@@ -1,0 +1,11 @@
+{
+  "type": "marketing",
+  "fromEmail": "team@example.com",
+  "replyTo": "support@example.com",
+  "locale": "en-US",
+  "subject": "New dashboard features are ready",
+  "preheader": "See the reporting improvements now available in your workspace.",
+  "variables": ["firstName", "dashboardUrl", "preferencesUrl"],
+  "html": "<html><body><h1>Hello {{firstName}}</h1><p>Your new dashboard features are ready.</p><p><a href=\"https://example.com/dashboard\">Open your dashboard</a></p><img src=\"https://example.com/hero.png\" alt=\"Dashboard preview\"><p>Need help? Contact support@example.com.</p><footer>Example Inc. Privacy and terms. <a href=\"https://example.com/preferences\">Manage preferences or unsubscribe</a></footer></body></html>",
+  "text": "Hello {{firstName}}, your new dashboard features are ready. Open your dashboard: https://example.com/dashboard Need help? Contact support@example.com. Manage preferences or unsubscribe: https://example.com/preferences"
+}

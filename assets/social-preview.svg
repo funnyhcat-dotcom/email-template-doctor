@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111827"/>
+  <circle cx="1030" cy="125" r="215" fill="#ec4899" opacity="0.24"/>
+  <circle cx="145" cy="540" r="230" fill="#06b6d4" opacity="0.16"/>
+  <text x="78" y="215" fill="#f9fafb" font-family="Arial, sans-serif" font-size="72" font-weight="700">email-template-doctor</text>
+  <text x="82" y="308" fill="#fbcfe8" font-family="Arial, sans-serif" font-size="34">Catch broken email templates before customers do</text>
+  <text x="82" y="398" fill="#d1d5db" font-family="Arial, sans-serif" font-size="30">Plain text • unsubscribe • a11y • links • placeholders</text>
+  <rect x="82" y="468" width="500" height="64" rx="18" fill="#ec4899"/>
+  <text x="112" y="510" fill="#fff1f2" font-family="Arial, sans-serif" font-size="30" font-weight="700">npx email-template-doctor</text>
+</svg>

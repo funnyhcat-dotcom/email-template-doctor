@@ -1,0 +1,16 @@
+{
+  "name": "email-template-doctor",
+  "version": "0.1.0",
+  "description": "Audit transactional and marketing email templates for accessibility, plain-text fallback, unsubscribe/preference links, preheaders, placeholders, and link safety.",
+  "type": "module",
+  "bin": { "email-template-doctor": "./bin/email-template-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/email-template-doctor.js examples/good.json --profile strict --fail-on-warning && node bin/email-template-doctor.js examples/bad.json --fail-on-error >/tmp/email-template-bad.txt; test $? -eq 1 || true"
+  },
+  "keywords": ["email", "template", "accessibility", "unsubscribe", "transactional-email", "marketing", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}

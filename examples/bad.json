@@ -1,0 +1,5 @@
+{
+  "type": "marketing",
+  "subject": "URGENT!!! FREE MONEY ACT NOW!!!",
+  "html": "<h1>Hi {{name}}</h1><p>Click here to reset token {{token}}</p><a href=\"javascript:alert(1)\">click here</a><img src=\"x.png\"><p>Your password is {{password}}</p>"
+}
